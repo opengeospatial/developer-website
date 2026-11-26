@@ -135,17 +135,16 @@ The workflow triggers on:
 Scheduled and manual runs report results and regenerate the SBOM artifacts, but
 do not commit anything to the repository.
 
-### Running the scan locally
+### Running the scan locally with docker
 
 ```bash
-npm install
-trivy fs . --scanners vuln,misconfig,secret --severity CRITICAL,HIGH
+docker run --rm -v "$PWD:/workdir" aquasec/trivy:latest fs /workdir --include-dev-deps --scanners vuln,misconfig,secret --severity CRITICAL,HIGH
 ```
 
 For the SPDX BOM:
 
 ```bash
-trivy fs . --format spdx-json --output sbom.spdx.json
+ docker run --rm -v "$PWD:/workdir" aquasec/trivy:latest fs /workdir --format spdx-json --output /workdir/sbom.spdx.json
 ```
 
 ## Troubleshooting
