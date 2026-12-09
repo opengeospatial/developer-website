@@ -79,7 +79,7 @@
 | content-disposition | 0.5.2 | pkg:npm/content-disposition@0.5.2 |
 | cookie | 0.7.2 | pkg:npm/cookie@0.7.2 |
 | cors | 2.8.6 | pkg:npm/cors@2.8.6 |
-| cross-spawn | 7.0.6 | pkg:npm/cross-spawn@7.0.6 |
+| cross-spawn | 7.1.2 | pkg:npm/cross-spawn@7.1.2 |
 | debug | 2.6.9 | pkg:npm/debug@2.6.9 |
 | debug | 4.4.3 | pkg:npm/debug@4.4.3 |
 | deep-extend | 0.6.0 | pkg:npm/deep-extend@0.6.0 |
@@ -98,7 +98,7 @@
 | emoji-regex | 9.2.2 | pkg:npm/emoji-regex@9.2.2 |
 | encodeurl | 1.0.2 | pkg:npm/encodeurl@1.0.2 |
 | encodeurl | 2.0.0 | pkg:npm/encodeurl@2.0.0 |
-| engine.io | 6.6.11 | pkg:npm/engine.io@6.6.11 |
+| engine.io | 6.6.13 | pkg:npm/engine.io@6.6.13 |
 | engine.io-client | 6.6.7 | pkg:npm/engine.io-client@6.6.7 |
 | engine.io-parser | 5.2.3 | pkg:npm/engine.io-parser@5.2.3 |
 | es-define-property | 1.0.1 | pkg:npm/es-define-property@1.0.1 |
@@ -266,7 +266,7 @@
 | with | 7.0.2 | pkg:npm/with@7.0.2 |
 | wrap-ansi | 7.0.0 | pkg:npm/wrap-ansi@7.0.0 |
 | wrap-ansi | 8.1.0 | pkg:npm/wrap-ansi@8.1.0 |
-| ws | 8.21.3 | pkg:npm/ws@8.21.3 |
+| ws | 8.23.1 | pkg:npm/ws@8.23.1 |
 | xmlhttprequest-ssl | 2.1.2 | pkg:npm/xmlhttprequest-ssl@2.1.2 |
 | y18n | 5.0.8 | pkg:npm/y18n@5.0.8 |
 | yargs | 17.7.3 | pkg:npm/yargs@17.7.3 |
